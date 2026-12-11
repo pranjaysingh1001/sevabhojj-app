@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BBQ Food Truck — Scaffold</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --charcoal-900:#201912; --charcoal-700:#3A2E22;
+    --ember-600:#C1440E; --ember-500:#E05E22;
+    --mustard-400:#E8A33D; --cream-100:#FBF4E8; --cream-50:#FFFBF4;
+    --smoke-400:#8A7E70;
+    --font-display:'Fjalla One', sans-serif;
+    --font-body:'Open Sans', sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; background:var(--cream-100); color:var(--charcoal-900);
+    font-family:var(--font-body); line-height:1.6;
+    padding-top:env(safe-area-inset-top,0px);
+  }
+  h1,h2,h3 { font-family:var(--font-display); font-weight:400; margin:0 0 .4em; color:var(--charcoal-900); }
+  .container { max-width:1140px; margin:0 auto; padding:0 24px; }
+  section { padding:72px 0; }
+  .hero { background:var(--charcoal-900); color:var(--cream-50); text-align:center; }
+  .hero h1 { font-size:clamp(36px,6vw,56px); color:var(--mustard-400); }
+  .hero p { max-width:520px; margin:0 auto; opacity:.85; }
+  .eyebrow { color:var(--ember-600); font-weight:700; letter-spacing:.02em; margin-bottom:.3em; }
+  .grid { display:grid; gap:24px; }
+  .grid-3 { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+  .card {
+    background:var(--cream-50); border:1px solid var(--smoke-400);
+    border-radius:6px; padding:20px; box-shadow:0 2px 10px rgba(32,25,18,.12);
+  }
+  .card img { width:100%; border-radius:4px; aspect-ratio:4/3; object-fit:cover; background:var(--smoke-400); }
+  .price { color:var(--ember-600); font-weight:700; }
+  .menu-item { display:flex; gap:16px; align-items:flex-start; padding:16px 0; border-bottom:1px solid var(--smoke-400); }
+  .menu-item img { width:88px; height:88px; border-radius:4px; object-fit:cover; flex-shrink:0; background:var(--smoke-400); }
+  .menu-item .info { flex:1; }
+  .schedule-list { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  .schedule-card { background:var(--cream-50); border:1px solid var(--smoke-400); border-radius:6px; padding:16px 20px; }
+  .schedule-card .dates { color:var(--ember-600); font-weight:700; font-size:14px; }
+  .about { background:var(--cream-50); }
+  .contact { background:var(--charcoal-700); color:var(--cream-50); }
+  .contact a { color:var(--mustard-400); }
+  .btn {
+    display:inline-block; background:var(--ember-600); color:var(--cream-50);
+    padding:12px 28px; border-radius:4px; text-decoration:none; font-weight:600;
+    border:none; cursor:pointer;
+  }
+  .btn:hover { background:var(--ember-500); }
+  footer { text-align:center; padding:24px; font-size:14px; color:var(--smoke-400); }
+</style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="container">
+      <h1>just grill it</h1>
+      <p>Smoky, slow-cooked barbecue served straight from the truck, wherever the road takes us next.</p>
+      <br>
+      <a href="#contact" class="btn">Find the Truck</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <p class="eyebrow">Today's Picks</p>
+      <h2>Our Daily Specials</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <img alt="Grilled pork ribs">
+          <h3>Grilled Pork Ribs</h3>
+          <p class="price">$35.50</p>
+        </div>
+        <div class="card">
+          <img alt="Toast burger and fries">
+          <h3>Toast Burger &amp; Fries</h3>
+          <p class="price">$47.50</p>
+        </div>
+        <div class="card">
+          <img alt="Porterhouse steak">
+          <h3>Porterhouse Steak</h3>
+          <p class="price">$55.50</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <p class="eyebrow">Full Menu</p>
+      <h2>Menu</h2>
+      <div class="menu-item">
+        <img alt="Grilled Toast Burger">
+        <div class="info"><h3>Grilled Toast Burger</h3><p>Smoky grilled patty, toasted brioche, house sauce.</p></div>
+        <p class="price">$35.00</p>
+      </div>
+      <div class="menu-item">
+        <img alt="Porterhouse Steak">
+        <div class="info"><h3>Porterhouse Steak</h3><p>Char-grilled and rested, served with a side of your choice.</p></div>
+        <p class="price">$25.50</p>
+      </div>
+      <div class="menu-item">
+        <img alt="Baby Back Ribs">
+        <div class="info"><h3>Baby Back Ribs</h3><p>Low and slow, finished with our signature glaze.</p></div>
+        <p class="price">$31.00</p>
+      </div>
+      <div class="menu-item">
+        <img alt="Grilled Spicy Chicken">
+        <div class="info"><h3>Grilled Spicy Chicken</h3><p>Marinated overnight, grilled to order.</p></div>
+        <p class="price">$22.00</p>
+      </div>
+      <div class="menu-item">
+        <img alt="New York Strip Steak">
+        <div class="info"><h3>New York Strip Steak</h3><p>Hand-cut and seared over an open flame.</p></div>
+        <p class="price">$37.00</p>
+      </div>
+      <div class="menu-item">
+        <img alt="Refreshing Beverages">
+        <div class="info"><h3>Refreshing Beverages</h3><p>Cold drinks to cool down between bites.</p></div>
+        <p class="price">$3.50</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <p class="eyebrow">Find Us</p>
+      <h2>Location &amp; Schedule</h2>
+      <div class="schedule-list">
+        <div class="schedule-card"><p class="dates">20–27 Oct</p><h3>Brooklyn</h3><p>20 Cooper Square, NY 10003<br>09:00–18:00</p></div>
+        <div class="schedule-card"><p class="dates">28–31 Oct</p><h3>The Bronx</h3><p>20 Cooper Square, NY 10003<br>09:00–18:00</p></div>
+        <div class="schedule-card"><p class="dates">01–05 Nov</p><h3>Manhattan</h3><p>20 Cooper Square, NY 10003<br>09:00–18:00</p></div>
+        <div class="schedule-card"><p class="dates">02–08 Nov</p><h3>Staten Island</h3><p>20 Cooper Square, NY 10003<br>09:00–18:00</p></div>
+        <div class="schedule-card"><p class="dates">09–17 Nov</p><h3>Brooklyn</h3><p>20 Cooper Square, NY 10003<br>09:00–18:00</p></div>
+        <div class="schedule-card"><p class="dates">18–20 Nov</p><h3>Queens</h3><p>20 Cooper Square, NY 10003<br>09:00–18:00</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <p class="eyebrow">About</p>
+      <h2>Hello, I'm John Oliver</h2>
+      <p style="max-width:640px;">We started this truck with one goal: bring real, slow-smoked barbecue to every corner of the city. Every dish is grilled to order, right where you can see it.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="eyebrow" style="color:var(--mustard-400);">Get In Touch</p>
+      <h2 style="color:var(--cream-50);">Contact</h2>
+      <p>Phone: 929-242-6868<br>Email: <a href="mailto:contact@info.com">contact@info.com</a></p>
+      <a href="mailto:contact@info.com" class="btn">Send Message</a>
+    </div>
+  </section>
+
+  <footer>Scaffold recreation of a BBQ Food Truck demo page — placeholder content.</footer>
+
+</body>
+</html>

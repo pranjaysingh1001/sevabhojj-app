@@ -1,0 +1,10 @@
+{
+  "name": "FoodRescue",
+  "description": "Real-time surplus food rescue platform connecting restaurants, marriage halls, and supermarkets with nearby NGOs, shelters, and pickup volunteers using geospatial matching and AI visual freshness screening.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

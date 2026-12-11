@@ -1,0 +1,9 @@
+{
+  "name": "SevaBhojj — Surplus Food Redistribution",
+  "short_name": "SevaBhojj",
+  "description": "Real-time surplus food rescue connecting local restaurants, marriage halls, and supermarkets with nearby NGOs and pickup volunteers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF4E8",
+  "theme_color": "#201912"
+}

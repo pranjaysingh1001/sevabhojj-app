@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --charcoal-900: #201912;
+  --charcoal-700: #3A2E22;
+  --ember-600: #C1440E;
+  --ember-500: #E05E22;
+  --mustard-400: #E8A33D;
+  --cream-100: #FBF4E8;
+  --cream-50: #FFFBF4;
+  --smoke-400: #8A7E70;
+  --forest-700: #166534;
+  --amber-700: #B45309;
+  --crimson-700: #B91C1C;
+  --font-display: 'Fjalla One', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--cream-100);
+    color: var(--charcoal-900);
+    font-family: var(--font-body);
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--cream-100);
+    color: var(--charcoal-900);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Ensure Leaflet maps stay cleanly layered under sticky top navigation */
+.leaflet-container {
+  font-family: var(--font-body);
+  z-index: 10;
+  background-color: #EFE6D6;
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 10 !important;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  background: rgba(255, 251, 244, 0.85) !important;
+  color: #3A2E22 !important;
+}
